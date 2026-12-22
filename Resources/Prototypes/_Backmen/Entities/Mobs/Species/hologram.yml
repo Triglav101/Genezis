@@ -74,7 +74,7 @@
     - type: AnimationPlayer
     - type: DoAfter
     - type: Speech
-      speechSounds: Alto
+      speechSounds: TriglavUnisex
     - type: Vocal
       sounds:
         Male: MaleHuman

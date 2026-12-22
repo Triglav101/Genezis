@@ -13113,13 +13113,6 @@ entities:
     - type: Transform
       pos: 44.51329,7.4417505
       parent: 1653
-- proto: ToySpawner
-  entities:
-  - uid: 1246
-    components:
-    - type: Transform
-      pos: 40.5,0.5
-      parent: 1653
 - proto: UraniumReinforcedWindowDirectional
   entities:
   - uid: 852

@@ -74564,13 +74564,6 @@ entities:
     - type: Transform
       pos: 92.5,-33.5
       parent: 1
-- proto: RMCCrayonRed
-  entities:
-  - uid: 5111
-    components:
-    - type: Transform
-      pos: 84.5995,-12.559999
-      parent: 1
 - proto: RMCCurtainShowerOpen
   entities:
   - uid: 3049

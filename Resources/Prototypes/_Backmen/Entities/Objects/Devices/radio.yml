@@ -17,7 +17,7 @@
   - type: UseDelay
     delay: 10
   - type: Speech
-    speechSounds: Combine
+    speechSounds: TriglavUnisex
 #  - type: SpeakOnUse
 #    pack: ArtilleryComander
 

@@ -10122,35 +10122,6 @@ entities:
     - type: Transform
       pos: 9.484064,1.5430219
       parent: 2
-- proto: ToySeraph
-  entities:
-  - uid: 1848
-    components:
-    - type: Transform
-      pos: 8.523639,26.659098
-      parent: 2
-- proto: ToySpawner
-  entities:
-  - uid: 1024
-    components:
-    - type: Transform
-      pos: -7.5,-1.5
-      parent: 2
-  - uid: 1027
-    components:
-    - type: Transform
-      pos: -7.5,-7.5
-      parent: 2
-  - uid: 1869
-    components:
-    - type: Transform
-      pos: 8.5,1.5
-      parent: 2
-  - uid: 1873
-    components:
-    - type: Transform
-      pos: 6.5,12.5
-      parent: 2
 - proto: TwoWayLever
   entities:
   - uid: 1831

@@ -443,7 +443,7 @@
   - type: InputMover
   - type: Speech
     speechVerb: Robotic
-    speechSounds: Borg
+    speechSounds: TriglavUnisex
   - type: Tag
     tags:
     - HideContextMenu

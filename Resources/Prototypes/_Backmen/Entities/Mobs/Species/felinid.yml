@@ -52,7 +52,7 @@
     stealthy: true
     stripTimeReduction: 1
   - type: Speech
-    speechSounds: Alto
+    speechSounds: TriglavUnisex
   - type: DamageOnHighSpeedImpact
     damage:
       types:

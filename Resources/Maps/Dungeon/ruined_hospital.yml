@@ -5355,18 +5355,6 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 12.5,21.5
       parent: 1
-- proto: ToySpawner
-  entities:
-  - uid: 193
-    components:
-    - type: Transform
-      pos: 27.5,8.5
-      parent: 1
-  - uid: 793
-    components:
-    - type: Transform
-      pos: 17.5,14.5
-      parent: 1
 - proto: VendingMachineWallMedical
   entities:
   - uid: 433

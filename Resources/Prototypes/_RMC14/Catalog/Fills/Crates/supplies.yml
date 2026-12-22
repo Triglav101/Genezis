@@ -65,18 +65,5 @@
     - id: CMBucketMop
       amount: 1
 
-# /datum/supply_packs/poster
-
-# /datum/supply_packs/crayons
-- type: entity
-  id: RMCCrateSuppliesCrayons
-  parent: RMCCrateSupply
-  name: boxes of crayons
-  components:
-  - type: StorageFill
-    contents:
-      - id: RMCCrayonBox
-        amount: 5
-
 # /datum/supply_packs/presents
 # /datum/supply_packs/wrapping_supplies

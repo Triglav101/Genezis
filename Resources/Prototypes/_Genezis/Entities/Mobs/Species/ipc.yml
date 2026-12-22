@@ -104,7 +104,7 @@
         90: 0.4
     # Misc
     - type: Speech
-      speechSounds: IPC
+      speechSounds: TriglavUnisex
     - type: Vocal
       sounds:
         Male: UnisexIPC

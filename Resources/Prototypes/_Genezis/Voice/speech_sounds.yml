@@ -1,0 +1,26 @@
+﻿- type: speechSounds
+  id: Chitter
+  saySound:
+    path: /Audio/Nyanotrasen/Animals/moth_chitter.ogg
+  askSound:
+    path: /Audio/Nyanotrasen/Animals/moth_chitter.ogg
+  exclaimSound:
+    path: /Audio/Nyanotrasen/Animals/moth_chitter.ogg
+
+- type: speechSounds
+  id: Snake
+  saySound:
+    path: /Audio/Nyanotrasen/Voice/Talk/snake_speak.ogg
+  askSound:
+    path: /Audio/Nyanotrasen/Voice/Talk/snake_ask.ogg
+  exclaimSound:
+    path: /Audio/Nyanotrasen/Voice/Talk/snake_exclaim.ogg
+
+- type: speechSounds
+  id: TriglavUnisex
+  saySound:
+    path: /Audio/Genezis/Voice/Talk/say.ogg
+  askSound:
+    path: /Audio/Genezis/Voice/Talk/ask.ogg
+  exclaimSound:
+    path: /Audio/Genezis/Voice/Talk/exclaim.ogg

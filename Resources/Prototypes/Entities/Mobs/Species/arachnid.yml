@@ -71,7 +71,7 @@
         sprite: Mobs/Effects/burn_damage.rsi
   - type: Speech
     speechVerb: Arachnid
-    speechSounds: Arachnid
+    speechSounds: TriglavUnisex
     allowedEmotes: ['Click', 'Chitter']
   - type: Vocal
     sounds:

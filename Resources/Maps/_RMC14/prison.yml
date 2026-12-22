@@ -90626,13 +90626,6 @@ entities:
     - type: Transform
       pos: 48.537685,-47.484585
       parent: 1
-- proto: RMCCrayonBox
-  entities:
-  - uid: 20219
-    components:
-    - type: Transform
-      pos: 84.528145,18.525738
-      parent: 1
 - proto: RMCCrayonGreen
   entities:
   - uid: 20365
@@ -90653,13 +90646,6 @@ entities:
     components:
     - type: Transform
       pos: 50.536243,-49.495808
-      parent: 1
-- proto: RMCCrayonRed
-  entities:
-  - uid: 20357
-    components:
-    - type: Transform
-      pos: 43.507645,-54.505898
       parent: 1
 - proto: RMCCrayonYellow
   entities:

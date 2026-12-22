@@ -34,7 +34,6 @@
         children:
         - id: ClothingMaskRat
         - id: ClothingMaskFox
-        - id: ClothingMaskBee
         - id: ClothingMaskBear
         - id: ClothingMaskRaven
         - id: ClothingMaskJackal
@@ -110,12 +109,10 @@
         - id: ClothingNeckCloakGay
         - id: ClothingNeckCloakEnby
         - id: ClothingNeckCloakPan
-      - id: ToySkeleton
       - id: Basketball
       - id: Football
       - id: BalloonNT
       - id: BalloonCorgi
-      - id: MysteryFigureBox
       - id: RubberChicken
       # Cult
       - !type:AllSelector
@@ -270,7 +267,6 @@
       - id: ToolboxElectricalFilled
       - id: ToolboxMechanicalFilled
       - id: ClothingBeltUtility
-      - id: ToolboxArtisticFilled
       - id: GeigerCounter
       - id: trayScanner
       - id: HandheldGPSBasic

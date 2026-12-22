@@ -1,0 +1,86 @@
+- type: entity
+  abstract: true
+  id: PlanetBaseRockWall
+  description: Стена полностью состоящая из каменных награмождений.
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Wall
+  components:
+  - type: Transform
+    anchored: true
+  - type: SoundOnGather
+  - type: Gatherable
+    toolWhitelist:
+      tags:
+        - Pickaxe
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+      - trigger:
+          !type:DamageTrigger
+          damage: 150
+        behaviors:
+          - !type:DoActsBehavior
+            acts: ["Destruction"]    
+  - type: Physics
+    bodyType: Static
+  - type: Sprite
+    drawdepth: Walls
+  - type: PlacementReplacement
+    key: walls
+  - type: Occluder
+  - type: Airtight
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.5,-0.5,0.5,0.5"
+        mask:
+        - FullTileMask
+        layer:
+        - WallLayer
+        density: 1000
+  - type: XenoWeedable
+    spawn: XenoWeedsWall
+  - type: XenoConstructionSupport
+  - type: RMCDropshipBlocked
+  - type: MinimapColor
+    color: "#ebe5e5ee"
+
+- type: entity
+  parent: PlanetBaseRockWall
+  id: PlanetRockWall
+  suffix: Триглав
+  name: каменная стена
+  description: Стена полностью состоящая из каменных награмождений, чаще всего встречаются в пещерах.
+  components:
+  - type: Sprite
+    sprite: Genezis/Structures/Planet/planetwall_rock.rsi
+    state: rock
+  - type: Icon
+    sprite: Genezis/Structures/Planet/planetwall_rock.rsi
+    state: rock
+  - type: IconSmooth
+    key: walls
+    base: rock
+
+- type: entity
+  parent: PlanetRockWall
+  id: PlanetRockWallBorder
+  suffix: Триглав
+  name: каменная стена рамки
+  components:
+  - type: Sprite
+    sprite: Genezis/Structures/Planet/planetwall_rock.rsi
+    state: rock_border
+  - type: Icon
+    sprite: Genezis/Structures/Planet/planetwall_rock.rsi
+    state: rock_border
+  - type: IconSmooth
+    key: walls
+    base: rock_border

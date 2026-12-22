@@ -1,32 +1,4 @@
 - type: entityTable
-  id: ToolboxArtisticFilledEntityTable
-  table: !type:AllSelector
-    children:
-    - id: CrayonBox
-    - id: Paper
-      amount: !type:ConstantNumberSelector
-        value: 3
-    - id: Pen
-    - id: MysteryFigureBox
-      amount: !type:RangeNumberSelector
-        range: 0, 2
-    - id: BookRandom
-      amount: !type:ConstantNumberSelector
-        value: 2
-    - id: CrayonMime
-    - id: CrayonRainbow
-
-- type: entity
-  parent: ToolboxArtistic
-  id: ToolboxArtisticFilled
-  suffix: Filled
-  components:
-  - type: EntityTableContainerFill
-    containers:
-      storagebase: !type:NestedSelector
-        tableId: ToolboxArtisticFilledEntityTable
-
-- type: entityTable
   id: ToolboxEmergencyFilledEntityTable
   table: !type:AllSelector
     children:

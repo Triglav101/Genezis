@@ -2108,13 +2108,6 @@ entities:
     - type: Transform
       pos: 3.6255834,-4.6830225
       parent: 2
-- proto: ToySpawner
-  entities:
-  - uid: 246
-    components:
-    - type: Transform
-      pos: 3.5,10.5
-      parent: 2
 - proto: VendingMachineAmmoMTF
   entities:
   - uid: 335

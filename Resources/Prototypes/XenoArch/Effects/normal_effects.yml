@@ -92,9 +92,6 @@
     - id: FoodPacketRaisinsTrash
       prob: 0.1
       orGroup: Trash
-    - id: ToySpawner
-      prob: 0.1
-      orGroup: Trash
 
 - type: artifactEffect
   id: EffectLightFlicker

@@ -769,7 +769,7 @@ entities:
       linkedPorts:
         226:
         - DoorStatus: DoorBolt
-- proto: AirlockHatchBasik
+- proto: AirlockHatch
   entities:
   - uid: 226
     components:

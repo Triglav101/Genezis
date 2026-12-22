@@ -242,7 +242,7 @@
       #   type: SurgeryBui
   - type: Puller
   - type: Speech
-    speechSounds: Alto
+    speechSounds: TriglavUnisex
   - type: DamageForceSay
   - type: Vocal
     sounds:

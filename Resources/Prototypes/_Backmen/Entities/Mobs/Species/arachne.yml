@@ -112,7 +112,7 @@
     damageContainer: HalfSpirit
     damageModifierSet: HalfSpirit
   - type: Speech
-    speechSounds: Alto
+    speechSounds: TriglavUnisex
   - type: DamageOnHighSpeedImpact
     damage:
       types:

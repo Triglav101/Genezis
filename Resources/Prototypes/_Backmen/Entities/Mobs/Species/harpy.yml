@@ -119,7 +119,7 @@
         types:
           Piercing: 5
     - type: Speech
-      speechSounds: Alto
+      speechSounds: TriglavUnisex
     - type: Vocal
       sounds:
         Male: SoundsHarpy

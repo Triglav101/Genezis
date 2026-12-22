@@ -2658,23 +2658,6 @@ entities:
     - type: Transform
       pos: 5.5,-4.5
       parent: 1
-- proto: ToySpawner
-  entities:
-  - uid: 163
-    components:
-    - type: Transform
-      pos: 2.5,4.5
-      parent: 1
-  - uid: 164
-    components:
-    - type: Transform
-      pos: 6.5,2.5
-      parent: 1
-  - uid: 165
-    components:
-    - type: Transform
-      pos: 43.5,3.5
-      parent: 1
 - proto: VendingMachineRestockMedical
   entities:
   - uid: 378

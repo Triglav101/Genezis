@@ -151,7 +151,7 @@
     proto: robot
   - type: Speech
     speechVerb: Robotic
-    speechSounds: Borg
+    speechSounds: TriglavUnisex
   - type: Vocal
     sounds:
       Unsexed: UnisexSilicon

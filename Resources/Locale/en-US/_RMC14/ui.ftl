@@ -1,5 +1,4 @@
 ﻿cm-ui-rmc14 = Интерфейс Триглава
-cm-ui-roadmap = Дорожная карта
 
 rmc-ui-named-items = Именные вещи
 rmc-ui-named-items-displayed-as = Будет отображаться как «Ваше пользовательское имя» штурмовой шлем.

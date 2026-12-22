@@ -110,9 +110,6 @@ SpawnMobRaccoonMorticia: SpawnMobGorillaLargo
 # 2023-07-10
 Intercom: IntercomCommon
 
-# 2023-07-12
-ToyAssistant: ToyFigurinePassenger
-
 # 2023-07-20
 ForensicGloves: ClothingHandsGlovesForensic
 
@@ -308,8 +305,8 @@ YellowOxygenTank: OxygenTank
 YellowOxygenTankFilled: OxygenTankFilled
 
 # 2024-01-30 Backmen
-AirlockHatch: AirlockHatchBasik
-AirlockHatchMaintenance: AirlockHatchMaint
+# AirlockHatch: AirlockHatchBasik
+# AirlockHatchMaintenance: AirlockHatchMaint
 
 # 2024-02-12
 FoodDonutBlumpkin: FoodDonutBluePumpkin
@@ -821,7 +818,6 @@ CMCrateSupplyInternals: RMCCrateSupplyInternals
 CMCrateSupplyEvacuation: RMCCrateSupplyEvacuation
 CMCrateSuppliesBoxes: RMCCrateSuppliesBoxes
 CMCrateSupplyJanitor: RMCCrateSupplyJanitor
-CMCrateSuppliesCrayons: RMCCrateSuppliesCrayons
 #CMCrateM54C: RMCCrateM54C
 CMCrateM54CE2: RMCCrateM54CE2
 CMCrateSU6: RMCCrateSU6
@@ -1097,10 +1093,6 @@ DrinkIrishCarBomb: DrinkIrishSlammer
 ColMarTechExecutiveOfficerEquipment: ColMarTechSeniorOfficerEquipment
 
 # 2024-11-2
-ToolboxArtistic: RMCToolboxMechanicalGreen
-ToolboxArtisticFilled: RMCToolboxMechanicalGreenFilled
-ToolboxSyndicate: RMCToolboxSyndicate
-ToolboxSyndicateFilled: RMCToolboxSyndicateFilled
 Bible: RMCBible
 
 # 2024-11-7
@@ -1149,15 +1141,6 @@ CMWeaponPistolM77Empty: RMCWeaponPistolM77Empty
 
 # 2025-01-07
 FoodGoldenApple: RMCFoodGoldenApple
-
-# 2025-01-15
-CrayonBox: RMCCrayonBox
-CrayonRed: RMCCrayonRed
-CrayonOrange: RMCCrayonOrange
-CrayonYellow: RMCCrayonYellow
-CrayonGreen: RMCCrayonGreen
-CrayonBlue: RMCCrayonBlue
-CrayonPurple: RMCCrayonPurple
 
 # 2025-01-16
 RMCBoxMagazineRevolverMarksmanM44: RMCBoxMagazineRevolverM44Marksman

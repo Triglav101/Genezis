@@ -102,7 +102,7 @@
   - type: Oracle
   - type: Emoting
   - type: Speech
-    speechSounds: Tenor
+    speechSounds: TriglavUnisex
   - type: Psionic
   - type: SolutionContainerManager
     solutions:

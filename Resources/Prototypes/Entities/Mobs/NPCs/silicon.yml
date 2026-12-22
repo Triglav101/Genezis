@@ -111,7 +111,7 @@
     - Robotics
   - type: Speech
     speechVerb: Robotic
-    speechSounds: Pai #couldn't decide if this should be borg or pai sounds so I flipped a coin.
+    speechSounds: TriglavUnisex
   - type: TypingIndicator
     proto: robot
   - type: ZombieImmune

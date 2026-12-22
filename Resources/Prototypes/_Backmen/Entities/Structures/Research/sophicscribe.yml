@@ -15,7 +15,7 @@
   - type: SophicScribe
   - type: Emoting
   - type: Speech
-    speechSounds: Snake
+    speechSounds: TriglavUnisex
   - type: IntrinsicRadioReceiver
   - type: IntrinsicRadioTransmitter
     channels:

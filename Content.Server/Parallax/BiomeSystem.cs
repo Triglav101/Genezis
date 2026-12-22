@@ -127,10 +127,10 @@ public sealed partial class BiomeSystem : SharedBiomeSystem
             SetSeed(uid, component, _random.Next());
         }
 
-#pragma warning disable CS8604 // Возможно, аргумент-ссылка, допускающий значение NULL.
+#pragma warning disable CS8604 // пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ-пїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ NULL.
         if (_proto.TryIndex(component.Template, out var biome))
             SetTemplate(uid, component, biome);
-#pragma warning restore CS8604 // Возможно, аргумент-ссылка, допускающий значение NULL.
+#pragma warning restore CS8604 // пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ-пїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ NULL.
 
         var xform = Transform(uid);
         var mapId = xform.MapID;
@@ -1025,13 +1025,15 @@ public sealed partial class BiomeSystem : SharedBiomeSystem
         gravity.Inherent = true;
         Dirty(mapUid, gravity, metadata);
 
+
+        // РўСЂРёРіР»Р°РІ, Р±С‹Р»Рѕ #D8B059
         // Day lighting
         // Daylight: #D8B059
         // Midday: #E6CB8B
         // Moonlight: #2b3143
         // Lava: #A34931
         var light = EnsureComp<MapLightComponent>(mapUid);
-        light.AmbientLightColor = mapLight ?? Color.FromHex("#D8B059");
+        light.AmbientLightColor = mapLight ?? Color.FromHex("#000000");
         Dirty(mapUid, light, metadata);
 
         EnsureComp<RoofComponent>(mapUid);

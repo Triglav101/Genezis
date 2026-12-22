@@ -815,13 +815,6 @@ entities:
     - type: Transform
       pos: -0.5,-2.5
       parent: 50
-- proto: ToySpawner
-  entities:
-  - uid: 119
-    components:
-    - type: Transform
-      pos: -1.5,-4.5
-      parent: 50
 - proto: WallmountGeneratorElectronics
   entities:
   - uid: 121

@@ -143,10 +143,10 @@
   specificHeat: 20
   heatCapacityRatio: 1.4
   molarMass: 44
-  color: DCE6EB
-  gasOverlaySprite: /Textures/Effects/atmospherics.rsi
-  gasOverlayState: water_vapor
+  color: c4c8c9
+  gasOverlaySprite: /Textures/Effects/fire_greyscale.rsi
+  gasOverlayState: 3
   gasMolesVisible: 0.1
-  gasVisbilityFactor: 250
+  gasVisbilityFactor: 70
   reagent: Mirage
   pricePerMole: 4

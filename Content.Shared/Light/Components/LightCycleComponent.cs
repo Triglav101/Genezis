@@ -21,8 +21,10 @@ public sealed partial class LightCycleComponent : Component
     [DataField, AutoNetworkedField]
     public TimeSpan Offset;
 
+    /// Триглав, было enable.
+
     [DataField, AutoNetworkedField]
-    public bool Enabled = true;
+    public bool Enabled = false;
 
     /// <summary>
     /// Should the offset be randomised upon MapInit.

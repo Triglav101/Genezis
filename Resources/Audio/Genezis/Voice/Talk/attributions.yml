@@ -3,9 +3,7 @@
   copyright: "Some site in the internet"
 
 - files: [
-    "new_1.ogg",
-    "new_2.ogg",
-    "new_3.ogg",
-    "new_4.ogg",
-    "new_5.ogg",
+    "ask.ogg",
+    "say.ogg",
+    "exclaim.ogg",
   ]

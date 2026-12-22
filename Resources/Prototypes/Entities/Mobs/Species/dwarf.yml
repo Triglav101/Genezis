@@ -59,7 +59,7 @@
   - type: ReplacementAccent
     accent: dwarf
   - type: Speech
-    speechSounds: Bass
+    speechSounds: TriglavUnisex
   - type: HumanoidAppearance
     species: Human
     hideLayersOnEquip:

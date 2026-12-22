@@ -225,7 +225,7 @@
     - type: Ensnareable
       sprite: Objects/Misc/ensnare.rsi
     - type: Speech
-      speechSounds: Pai
+      speechSounds: TriglavUnisex
     - type: Vocal
       wilhelm: "/Audio/Voice/IPC/wilhelm.ogg"
       sounds:

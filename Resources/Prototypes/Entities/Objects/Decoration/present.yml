@@ -106,8 +106,6 @@
         orGroup: GiftPool
       - id: ToyNuke
         orGroup: GiftPool
-      - id: ToyFigurinePassenger
-        orGroup: GiftPool
       - id: ToyGriffin
         orGroup: GiftPool
       - id: ToyHonk

@@ -4646,13 +4646,6 @@ entities:
     - type: Transform
       pos: 17.5,27.5
       parent: 2
-- proto: ToolboxArtisticFilled
-  entities:
-  - uid: 623
-    components:
-    - type: Transform
-      pos: 39.425648,20.705383
-      parent: 2
 - proto: ToolboxElectricalFilled
   entities:
   - uid: 684

@@ -112193,13 +112193,6 @@ entities:
     - type: Transform
       pos: 100.5,118.5
       parent: 1
-- proto: RMCCrayonBox
-  entities:
-  - uid: 11100
-    components:
-    - type: Transform
-      pos: 166.5,49.5
-      parent: 1
 - proto: RMCCurtainMedical
   entities:
   - uid: 7240

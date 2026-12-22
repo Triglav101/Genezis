@@ -489,23 +489,6 @@ entities:
     - type: Transform
       pos: 0.5923343,9.580391
       parent: 10
-- proto: ToySpawner
-  entities:
-  - uid: 470
-    components:
-    - type: Transform
-      pos: -7.5,-5.5
-      parent: 10
-  - uid: 471
-    components:
-    - type: Transform
-      pos: 0.5,-0.5
-      parent: 10
-  - uid: 472
-    components:
-    - type: Transform
-      pos: 9.5,7.5
-      parent: 10
 - proto: WallPlastitaniumIndestructible
   entities:
   - uid: 2
